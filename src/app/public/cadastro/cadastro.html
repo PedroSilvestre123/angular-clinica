@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Cadastro - Clínica Médica IMEPAC</title>
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;800&display=swap" rel="stylesheet">
+
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+	<link rel="stylesheet" href="/src/styles.css">
+	<link rel="stylesheet" href="./cadastro.css">
+</head>
+
+<body>
+	<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+	<script src="cadastro.ts"></script>
+	<div class="wave-background"></div>
+
+	<div class="main-container">
+		<div class="form-wrapper">
+			<nav class="inicio">
+				<a href="index.html" class="nav-button register">Inicio</a>
+			</nav>
+			<h1 class="form-title">CADASTRO</h1>
+			<form id="cadastroForm">
+				<div class="input-group mb-4">
+					<span class="input-group-text"><i class="bi bi-person-fill"></i></span>
+					<input type="text" id="nomeCompleto" class="form-control" placeholder="Nome completo" required>
+				</div>
+
+				<div class="input-group mb-4">
+					<span class="input-group-text"><i class="bi bi-envelope-fill"></i></span>
+					<input type="email" id="email" class="form-control" placeholder="Email" required>
+				</div>
+
+				<div class="input-group mb-4">
+					<span class="input-group-text"><i class="bi bi-lock-fill"></i></span>
+					<input type="password" id="senha" class="form-control" placeholder="Senha" required>
+				</div>
+				<button type="submit" class="form-button">Cadastrar-se</button>
+			</form>
+		</div>
+
+	</div>
+
+</body>
+
+</html>

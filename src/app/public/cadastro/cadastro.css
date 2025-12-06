@@ -1,0 +1,125 @@
+.main-container {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.form-wrapper {
+	width: 100%;
+	max-width: 450px;
+	text-align: center;
+}
+
+.form-title {
+	color: var(--azul-escuro);
+	font-weight: 700;
+	font-size: 2.5rem;
+	margin-bottom: 40px;
+}
+
+.input-group {
+	border-radius: 30px;
+	overflow: hidden;
+	box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.input-group .input-group-text {
+	background-color: #f0f4ff;
+	border: none;
+	padding: 0 18px;
+	color: var(--azul-escuro);
+}
+
+.input-group .form-control {
+	background-color: #f0f4ff;
+	border: none;
+	padding: 15px;
+	font-size: 1rem;
+	color: var(--texto-claro);
+}
+
+.input-group .form-control:focus {
+	box-shadow: none;
+	background-color: #e9effc;
+}
+
+.form-options {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-top: 15px;
+	margin-bottom: 30px;
+	padding: 0 10px;
+}
+
+.form-options .form-check-label,
+.form-options a {
+	font-size: 0.9rem;
+	color: var(--texto-claro);
+}
+
+.form-options a {
+	color: var(--azul-escuro);
+	text-decoration: none;
+	font-weight: 500;
+}
+
+.form-button {
+	background-color: var(--azul-escuro);
+	color: white;
+	width: 100%;
+	padding: 15px;
+	border: none;
+	border-radius: 30px;
+	font-size: 1.1rem;
+	font-weight: 600;
+	cursor: pointer;
+	transition: background-color 0.3s ease;
+}
+
+.form-button:hover {
+	background-color: var(--azul-medio);
+}
+
+.form-title {
+	line-height: 1.2;
+}
+
+.input-icon-wrapper {
+	position: relative;
+}
+
+.input-icon-wrapper .bi {
+	position: absolute;
+	left: 20px;
+	top: 50%;
+	transform: translateY(-50%);
+	color: var(--texto-claro);
+	font-size: 1.2rem;
+	pointer-events: none;
+}
+
+.form-control-icon {
+	background-color: #f0f4ff;
+	border: none;
+	border-radius: 30px;
+	width: 100%;
+	font-size: 1rem;
+	color: var(--texto-escuro);
+	padding: 16px 20px 16px 55px;
+	transition: background-color 0.3s ease;
+}
+
+.form-control-icon::placeholder {
+	color: var(--texto-claro);
+}
+
+.form-control-icon:focus {
+	box-shadow: none;
+	outline: none;
+	background-color: #e9effc;
+}
+
+.form-control-icon:focus+.bi {
+	color: var(--azul-escuro);
+}

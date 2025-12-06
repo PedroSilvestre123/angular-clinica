@@ -1,0 +1,222 @@
+/* Variáveis de Cores */
+:root {
+    --primary-color: #007bff; /* Azul vibrante (pode ser o azul institucional) */
+    --secondary-color: #28a745; /* Verde para ação/sucesso */
+    --text-color: #343a40; /* Texto escuro */
+    --light-bg: #f8f9fa; /* Fundo leve */
+    --white: #ffffff;
+    --shadow: rgba(0, 0, 0, 0.1);
+}
+
+/* Estilos Globais do Componente */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    position: relative; /* Para garantir que o conteúdo fique sobre a onda */
+    z-index: 10;
+}
+
+/* 🌊 Fundo em Formato de Onda */
+.wave-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh; /* Ocupa a altura total da viewport */
+    background: linear-gradient(180deg, var(--white) 0%, var(--light-bg) 100%);
+    /* Exemplo de forma de onda usando um pseudo-elemento ou imagem,
+       mas aqui usaremos um gradiente simples para um efeito clean */
+    z-index: 1; /* Fica abaixo do conteúdo */
+    clip-path: ellipse(150% 100% at 50% 100%); /* Cria um efeito de curva na base */
+}
+
+
+/* --- HEADER --- */
+
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo-img {
+    width: 50px; /* Tamanho do ícone/logo */
+    height: 50px;
+    margin-right: 10px;
+    border-radius: 50%; /* Se a imagem for um ícone redondo */
+}
+
+.logo-text {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+/* Navegação */
+.main-nav {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: 500;
+    padding: 5px 10px;
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--primary-color);
+}
+
+/* Botões (Login/Cadastro) */
+.nav-button {
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-weight: 600;
+    transition: background-color 0.3s, color 0.3s;
+    text-align: center;
+    display: inline-block;
+}
+
+.login {
+    background-color: var(--primary-color);
+    color: var(--white);
+    border: 2px solid var(--primary-color);
+}
+
+.login:hover {
+    background-color: #0056b3;
+}
+
+.register {
+    background-color: transparent;
+    color: var(--primary-color);
+    border: 2px solid var(--primary-color);
+}
+
+.register:hover {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+
+/* --- HERO SECTION (Conteúdo Principal) --- */
+
+.hero-section {
+    min-height: calc(100vh - 90px); /* 100vh menos a altura aproximada do header */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 0;
+}
+
+.hero-title {
+    font-size: 4.5rem;
+    line-height: 1.1;
+    font-weight: 300;
+    margin-bottom: 25px;
+    color: var(--text-color);
+}
+
+.hero-title span {
+    display: block;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.hero-button {
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    transition: transform 0.3s, box-shadow 0.3s;
+    box-shadow: 0 4px 10px var(--shadow);
+    position: relative; 
+  z-index: 10;        
+  cursor: pointer;
+}
+
+.hero-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Botão Principal: Agende agora */
+.hero-button:first-child {
+    background-color: var(--secondary-color); /* Verde Ação */
+    color: var(--white);
+    border: none;
+}
+
+/* Botão Secundário: Saiba mais */
+.hero-button:last-child {
+    background-color: var(--white);
+    color: var(--text-color);
+    border: 1px solid #ccc;
+}
+
+
+/* --- MEDIA QUERIES (Responsividade) --- */
+
+@media (max-width: 768px) {
+    .main-header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .main-nav {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .hero-title {
+        font-size: 3rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero-button {
+        width: 250px; /* Largura fixa para mobile */
+        text-align: center;
+    }
+
+    .wave-background {
+        clip-path: ellipse(150% 100% at 50% 90%); /* Ajusta a onda em telas menores */
+    }
+}
+
+@media (max-width: 480px) {
+    .logo-text {
+        font-size: 1.2rem;
+    }
+    .main-nav {
+        gap: 10px;
+    }
+    .nav-button {
+        padding: 6px 10px;
+        font-size: 0.9rem;
+    }
+}

@@ -1,0 +1,43 @@
+.panel-content {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	height: 80vh;
+	text-align: center;
+}
+
+.panel-title {
+	font-size: 2.5rem;
+	font-weight: 700;
+	color: var(--azul-escuro);
+	margin-bottom: 40px;
+}
+
+.panel-nav {
+	display: flex;
+	flex-direction: column;
+	gap: 15px;
+	width: 100%;
+	max-width: 350px;
+}
+
+.panel-button {
+	background-color: var(--azul-escuro);
+	color: white;
+	text-decoration: none;
+	font-size: 1rem;
+	font-weight: 600;
+	padding: 15px 20px;
+	border-radius: 25px;
+	border: none;
+	cursor: pointer;
+	transition: all 0.3s ease;
+	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.panel-button:hover {
+	background-color: var(--azul-medio);
+	transform: translateY(-3px);
+	box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
